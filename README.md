@@ -1,11 +1,11 @@
-# Voiceover-Captions-AI
+﻿# Voiceover-Captions-AI
 **Site d’affiliation ElevenLabs — FR/EN — Netlify-ready — RGPD (Consent Mode v2)**  
 Domaine canonique : **https://www.voiceover-captions-ai.com** (avec forçage **www**)
 
 ---
 
 ## 1) Objectif & périmètre
-- Affiliate unique : `https://try.elevenlabs.io/q4qifzaxhkwg` (tous les CTA et liens produit).
+- Affiliate unique : `https://try.elevenlabs.io/uo7tjoejxk32` (tous les CTA et liens produit).
 - Produits & features (Studio 3.0) : Expressive Voiceovers, Eleven Music, AI Sound Effects, Voice Isolation, Voice Changer, Automatic Captioning, Speech Correction, Multiplayer Commenting, AI Script Generator.
 - Bilingue **FR/EN** (x-default = EN). Redirection langue **humains uniquement** (exclusion bots).
 - Accessibilité **WCAG 2.2 AA**, Core Web Vitals 2025 (CLS≈0), SEO 2025 (OG/Twitter, JSON-LD).
@@ -184,7 +184,7 @@ Redirection uniquement depuis la racine FR (/ ou /index.html) vers /en/ si navig
 Évite de perturber l’indexation (les bots ne sont pas redirigés).
 
 8) Checklist finale
- CTA : tous les liens → https://try.elevenlabs.io/q4qifzaxhkwg (rel="noopener sponsored").
+ CTA : tous les liens → https://try.elevenlabs.io/uo7tjoejxk32 (rel="noopener sponsored").
 
  Aucune erreur console (Chrome DevTools).
 

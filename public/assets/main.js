@@ -1,10 +1,10 @@
-// ==========================================================================
+﻿// ==========================================================================
 // Configuration et variables globales - VERSION CORRIGÉE
 // ==========================================================================
 
 // Configuration de l'application
 const CONFIG = {
-    affiliateLink: 'https://try.elevenlabs.io/q4qifzaxhkwg',
+    affiliateLink: 'https://try.elevenlabs.io/uo7tjoejxk32',
     gaTrackingId: 'G-952B25HTV8',
     newsletterEndpoint: 'https://script.google.com/macros/s/your-apps-script-url/exec',
     consentDuration: 365,
