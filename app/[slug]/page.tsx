@@ -18,8 +18,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const canonical = post.canonical ?? `/${post.slug}`;
 
+  // Le gabarit du layout ajoute " | Voiceover Captions AI" : on ne le garde que si le <title> reste <= 70 caractères.
+  const withBrand = `${post.title} | Voiceover Captions AI`;
+  const fullTitle = withBrand.length <= 70 ? withBrand : post.title;
+
   return {
-    title: post.title,
+    title: { absolute: fullTitle },
     description: post.description,
     alternates: {
       canonical,

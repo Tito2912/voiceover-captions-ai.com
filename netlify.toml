@@ -315,11 +315,7 @@
   force = true
 
 # Trailing slash cleanup (avoid duplicate URLs)
-[[redirects]]
-  from = "/blog/"
-  to = "/blog"
-  status = 301
-  force = true
+# NB: pas de règle "/blog/" -> "/blog" : Netlify ignore la barre finale et redirigerait /blog vers lui-même.
 
 [[redirects]]
   from = "/blog/index.html"
