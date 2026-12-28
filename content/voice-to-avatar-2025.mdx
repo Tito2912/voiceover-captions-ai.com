@@ -1,10 +1,10 @@
 ﻿---
 title: "ElevenLabs 3.0 + HeyGen: 2025 voice-to-avatar settings"
-description: "Tested workflow: ElevenLabs Studio 3.0 voices and dubbing, then avatar videos with stable lip-sync. Settings, mixing tips, and export checklist."
+description: "Workflow: ElevenLabs Studio 3.0 voices and dubbing, then avatar videos with stable lip-sync. Settings, mixing tips, and export checklist."
 canonical: "/voice-to-avatar-2025"
 type: "guide"
 date: "2025-02-15"
-updatedAt: "2026-03-17"
+updatedAt: "2026-12-28"
 primaryKeyword: "voice to avatar workflow"
 quickAnswer:
   - "Export a clean 48 kHz WAV voice track before sending it to the avatar tool."
@@ -32,19 +32,19 @@ faq:
     a: "Usually no. Send a clean voice file first, render the avatar, then mix music and effects afterward so the lip-sync engine only reacts to speech."
 ---
 
-_Updated Feb 15, 2025._
+_Updated Dec 28, 2026._
 
 ## Voice → avatar workflow 2025: ElevenLabs Studio 3.0 + HeyGen
 
-We built a full pipeline: record/clone in ElevenLabs Studio, dub in multiple languages, then feed the tracks into an avatar generator **without losing lip‑sync**. Here are the settings and the export checklist.
+This pipeline covers the full path: record/clone in ElevenLabs Studio, dub in multiple languages, then feed the tracks into an avatar generator **without losing lip‑sync**. Here are the settings and the export checklist.
 
-> Note: tests were run on Studio 3.0 late‑2024 models with **48 kHz WAV** exports, then rendered in <a href="https://www.heygen.com/?sid=rewardful&via=rayzvideoai" rel="nofollow sponsored noopener noreferrer" target="_blank">HeyGen</a> and <a href="https://capcutaffiliateprogram.pxf.io/yq111D" rel="nofollow sponsored noopener noreferrer" target="_blank">CapCut</a> using translation and lip‑sync enabled.
+> Note: this guide assumes **48 kHz WAV** exports from Studio 3.0, then a render in <a href="https://www.heygen.com/?sid=rewardful&via=rayzvideoai" rel="nofollow sponsored noopener noreferrer" target="_blank">HeyGen</a> and <a href="https://capcutaffiliateprogram.pxf.io/yq111D" rel="nofollow sponsored noopener noreferrer" target="_blank">CapCut</a> using translation and lip‑sync enabled.
 
-Use this as a repeatable template. Every step below is tested on short hooks (30–45 seconds) and mid-form explainers (4–8 minutes) so you can see where sync drifts and how to fix it quickly.
+Use this as a repeatable template. Try it first on a short clip, so you can see where sync drifts and fix it quickly.
 
 ## Baseline preset we keep loaded in Studio 3.0
 
-Start with one consistent preset so you’re not guessing per language. This is the build that survived the most tool handoffs:
+Start with one consistent preset so you’re not guessing per language. These values are a starting point to adjust by ear:
 
 If you want to follow this tutorial step-by-step, <a href="https://try.elevenlabs.io/uo7tjoejxk32" rel="nofollow sponsored noopener noreferrer" target="_blank">try ElevenLabs Studio here</a>.
 
@@ -71,7 +71,7 @@ If you want to follow this tutorial step-by-step, <a href="https://try.elevenlab
 
 1. Keep watermark on; add sensitive names to the blocklist so the translator never rewrites them.
 2. Enable “preserve punctuation”; manually tighten any pause longer than 900 ms on short hooks.
-3. For multilingual runs, generate EN → FR → ES in one session so the tone stays consistent; DE/PL benefit from a -2% tempo reduction.
+3. For multilingual runs, generate EN → FR → ES in one session so the tone stays consistent. Languages with longer lines, such as German, may need a slightly slower tempo or a manual retime.
 4. Export WAV + SRT per language, plus stems when music/SFX need to be remixed downstream.
 
 ## Step-by-step dubbing workflow
@@ -83,7 +83,7 @@ If you want to follow this tutorial step-by-step, <a href="https://try.elevenlab
 
 ## Avatar handoff
 
-Import the clean WAV into an avatar video tool and let it handle translation/lip‑sync. A simple reference pipeline is: [avatar-video-ai.com](https://avatar-video-ai.com/). For caption cleanup and timing review, you can also use <a href="https://videocaptionstudio.com" rel="noopener noreferrer" target="_blank">videocaptionstudio.com</a>. Tests: EN→FR→ES stayed synced on short hooks; DE needed one manual retime for plosives.
+Import the clean WAV into an avatar video tool and let it handle translation/lip‑sync. A simple reference pipeline is: [avatar-video-ai.com](https://avatar-video-ai.com/). For caption cleanup and timing review, you can also use <a href="https://videocaptionstudio.com" rel="noopener noreferrer" target="_blank">videocaptionstudio.com</a>. Check sync in every language before the final render.
 
 - Disable auto-normalise inside the avatar tool if you already mastered to -16 LUFS; double-normalising adds pumping.
 - Keep viseme smoothing at default; cranking it up makes consonants drift out of sync after translation.
@@ -115,7 +115,7 @@ If you want to mirror this exact export path, <a href="https://try.elevenlabs.io
 ## FAQ
 
 - **Does the watermark stay?** Yes by default; remove only if you own rights.
-- **Which languages stayed in sync?** EN, FR, ES stable; DE needs a quick review.
+- **Which languages stay in sync?** It depends on line length: review each language, especially those that run longer than the original.
 - **Music bed?** Add after avatars are rendered to avoid ducking issues.
 
 ## Templates you can copy

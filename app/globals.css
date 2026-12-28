@@ -47,3 +47,4 @@ a:hover{text-decoration:underline}
 .cookie-btn:hover{filter:brightness(.98)}
 .cookie-btn--primary{background:var(--link);color:#fff;border:1px solid rgba(0,0,0,.06)}
 .cookie-btn--primary:hover{filter:brightness(.98)}
+.grid>*,.stack>*,.hero-grid>*{min-width:0}.hero-media img{max-width:100%;height:auto}pre{max-width:100%;overflow-x:auto}@media (max-width:640px){main table{display:block;overflow-x:auto}}
