@@ -63,7 +63,7 @@ export function CookieBanner() {
         We use analytics cookies (Google Analytics 4) to improve the site. <Link href="/privacy-policy">Privacy policy</Link>
       </p>
       <div className="cookie-actions">
-        <button className="cookie-btn cookie-btn--primary" onClick={() => set('accepted')} type="button">
+        <button className="cookie-btn" onClick={() => set('accepted')} type="button">
           Accept
         </button>
         <button className="cookie-btn" onClick={() => set('refused')} type="button">
